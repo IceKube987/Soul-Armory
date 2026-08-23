@@ -20,7 +20,7 @@ import static com.iceKube.soulArmory.items.BaseSoulWeaponItem.SOUL_AMOUNT;
 public class BladeWaveSkill extends InstantSoulSkill {
     public BladeWaveSkill() {
         super(new ResourceLocation(SoulArmoryMod.MODID, "blade_wave"),
-                new ResourceLocation("textures/item/iron_sword.png"),
+                new ResourceLocation(SoulArmoryMod.MODID, "textures/icon/blade_wave.png"),
                 "blade_wave");
     }
 

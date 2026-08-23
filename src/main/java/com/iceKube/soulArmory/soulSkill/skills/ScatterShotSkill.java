@@ -19,7 +19,7 @@ import static com.iceKube.soulArmory.items.BaseSoulWeaponItem.SOUL_AMOUNT;
 public class ScatterShotSkill extends InstantSoulSkill {
     public ScatterShotSkill() {
         super(new ResourceLocation(SoulArmoryMod.MODID, "scatter_shot"),
-                new ResourceLocation("textures/item/arrow.png"),
+                new ResourceLocation(SoulArmoryMod.MODID, "textures/icon/scatter_shot.png"),
                 "scatter_shot"
         );
     }

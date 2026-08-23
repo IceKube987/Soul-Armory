@@ -1,6 +1,6 @@
 {
   "name": "连射",
-  "icon": "soul_armory:soul_bow",
+  "icon": "soul_armory:textures/icon/rapid_fire.png",
   "category": "soul_armory:soul_bow",
   "sortnum": 3,
   "pages": [

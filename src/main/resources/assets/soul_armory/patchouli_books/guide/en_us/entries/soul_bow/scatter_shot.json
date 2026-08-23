@@ -1,6 +1,6 @@
 {
   "name": "Scatter Shot",
-  "icon": "soul_armory:soul_bow",
+  "icon": "soul_armory:textures/icon/scatter_shot.png",
   "category": "soul_armory:soul_bow",
   "sortnum": 2,
   "pages": [

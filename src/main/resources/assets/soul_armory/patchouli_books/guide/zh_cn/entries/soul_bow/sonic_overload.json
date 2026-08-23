@@ -1,6 +1,6 @@
 {
   "name": "音爆",
-  "icon": "soul_armory:soul_bow",
+  "icon": "soul_armory:textures/icon/sonic_overload.png",
   "category": "soul_armory:soul_bow",
   "sortnum": 1,
   "pages": [

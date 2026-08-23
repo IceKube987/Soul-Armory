@@ -28,7 +28,7 @@ public class SonicBoomSkill extends InstantSoulSkill {
 
     public SonicBoomSkill() {
         super(new ResourceLocation(SoulArmoryMod.MODID, "sonic_boom"),
-                new ResourceLocation("textures/particle/sonic_boom_10.png"),
+                new ResourceLocation(SoulArmoryMod.MODID, "textures/icon/sonic_boom.png"),
                 "sonic_boom"
         );
     }

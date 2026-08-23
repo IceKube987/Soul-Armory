@@ -27,7 +27,7 @@ import static com.iceKube.soulArmory.items.BaseSoulWeaponItem.SOUL_AMOUNT;
 public class SonicOverloadSkill extends InstantSoulSkill {
     public SonicOverloadSkill() {
         super(new ResourceLocation(SoulArmoryMod.MODID, "sonic_overload"),
-                new ResourceLocation("textures/item/echo_shard.png"),
+                new ResourceLocation(SoulArmoryMod.MODID, "textures/icon/sonic_overload.png"),
                 "sonic_overload");
     }
 

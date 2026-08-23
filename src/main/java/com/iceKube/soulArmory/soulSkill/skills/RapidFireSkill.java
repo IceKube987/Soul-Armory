@@ -19,7 +19,7 @@ import static com.iceKube.soulArmory.items.SoulBowItem.LAST_EXECUTED_TIME;
 public class RapidFireSkill extends ContinuousSoulSkill {
     public RapidFireSkill() {
         super(new ResourceLocation(SoulArmoryMod.MODID, "rapid_fire"),
-                new ResourceLocation("textures/item/bow.png"),
+                new ResourceLocation(SoulArmoryMod.MODID, "textures/icon/rapid_fire.png"),
                 "rapid_fire");
     }
 

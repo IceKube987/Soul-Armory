@@ -20,7 +20,7 @@ import static com.iceKube.soulArmory.items.SoulBowItem.LAST_EXECUTED_TIME;
 public class BarrageSkill extends ContinuousSoulSkill {
     public BarrageSkill() {
         super(new ResourceLocation(SoulArmoryMod.MODID, "barrage"),
-                new ResourceLocation("textures/item/bow_pulling_2.png"),
+                new ResourceLocation(SoulArmoryMod.MODID, "textures/icon/barrage.png"),
                 "barrage");
     }
 

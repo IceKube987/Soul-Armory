@@ -1,6 +1,6 @@
 {
   "name": "Blade Wave",
-  "icon": "soul_armory:soul_sword",
+  "icon": "soul_armory:textures/icon/blade_wave.png",
   "category": "soul_armory:soul_sword",
   "sortnum": 2,
   "pages": [

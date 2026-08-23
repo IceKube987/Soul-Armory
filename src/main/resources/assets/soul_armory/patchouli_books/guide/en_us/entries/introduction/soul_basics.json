@@ -12,6 +12,10 @@
       "type": "patchouli:text",
       "title": "Overflow",
       "text": "You may notice a portion of your soul bar glows differently. That $(thing)overflow$() section drains on its own even while you are holding the weapon, and this decay stacks with the normal decay when you put the weapon away.$(br2)The best time to use your skills is while you have overflow energy — spending it there has the least impact on your sustained combat ability."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "By the way, hitting a warden with a soul weapon will grant you significantly more soul."
     }
   ]
 }

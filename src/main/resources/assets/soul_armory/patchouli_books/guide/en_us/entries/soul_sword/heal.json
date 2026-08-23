@@ -1,6 +1,6 @@
 {
   "name": "Heal",
-  "icon": "soul_armory:soul_sword",
+  "icon": "soul_armory:textures/icon/soul_heal.png",
   "category": "soul_armory:soul_sword",
   "sortnum": 1,
   "pages": [
