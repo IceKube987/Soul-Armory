@@ -145,7 +145,7 @@ public class SoulSwordItem extends BaseSoulWeaponItem implements CanApplySpeedBo
         tag.putFloat(SOUL_AMOUNT, Math.max(0, tag.getFloat(SOUL_AMOUNT) - Config.soulSwordSwitchSkillCost));
 
         // Play the switch sound and signal the client to play the switch VFX.
-        // TODO: Get my own SFX
+        // TODO: Use a unique SFX
         player.level().playSound(null, player.getOnPos(), SoundEvents.ENCHANTMENT_TABLE_USE, SoundSource.PLAYERS, 1, 1);
         ModPacketHandler.sendToPlayer(new SwitchSkillVFXS2CPacket(), player);
     }

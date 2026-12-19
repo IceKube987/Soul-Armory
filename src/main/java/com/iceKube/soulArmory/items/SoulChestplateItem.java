@@ -235,7 +235,7 @@ public class SoulChestplateItem extends ArmorItem {
         // next soul gained refreshes it — and it saves rewriting (and so resyncing) it forever on
         // an empty pool. Resting on a set bonus floor is a steady state rather than a dead one,
         // though, so that case needs the credit actively thrown away instead.
-        // That comment there is AI-generated. Long as heck, isn't it? Welp, keeping it might be beneficial.
+        // This comment is AI-generated. Very long, but I reckon I should keep it.
         if (soul <= floor) {
             if (floor > 0) discardDeadDecayCredit(NBT, currentGameTime);
             return soul;
@@ -254,7 +254,7 @@ public class SoulChestplateItem extends ArmorItem {
         // the clamp may have stopped it early, and charging for decay that never happened would
         // push the timestamp into the future. Rounded up because the pool is a float — addSoul pays
         // in raw damage — and a partial point still used up its tick block.
-        // This one, AI-generated too.
+        // This one is AI-generated too.
         long ticksSpent = (long) Math.ceil(soul - newSoul) * Config.soulArmorSoulDecaySpeed;
         NBT.putLong(LAST_UPDATE_GAME_TIME, lastUpdate + ticksSpent);
         return newSoul;
