@@ -1,0 +1,21 @@
+{
+  "type": "patchouli:shapeless_book_recipe",
+  "book": "soul_armory:guide",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "patchouli"
+    }
+  ],
+  "ingredients": [
+    { "item": "minecraft:book" },
+    [
+      { "item": "minecraft:sculk" },
+      { "item": "minecraft:sculk_catalyst" },
+      { "item": "minecraft:sculk_sensor" },
+      { "item": "minecraft:sculk_shrieker" },
+      { "item": "minecraft:echo_shard" }
+    ]
+  ]
+}
